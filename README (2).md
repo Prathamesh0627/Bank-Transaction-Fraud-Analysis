@@ -115,8 +115,8 @@ Each transaction earns **+1** for every flag it triggers:
 
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone <https://github.com/Prathamesh0627/Bank-Transaction-Fraud-Analysis.git>
+cd <Bank-Transaction-Fraud-Analysis
 
 # 2. Install dependencies
 pip install pandas numpy matplotlib seaborn jupyter
